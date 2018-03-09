@@ -1,1 +1,1 @@
-使用Markdown語言 https://zh.wikipedia.org/wiki/Markdown
+使用Markdown語法 https://zh.wikipedia.org/wiki/Markdown
